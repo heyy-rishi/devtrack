@@ -1,0 +1,28 @@
+# Maven / Java build outputs
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# macOS
+.DS_Store
